@@ -1,0 +1,37 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env*/
+.venv*/
+*.egg-info/
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Build / logs
+build/
+dist/
+*.log
+logs/
+tensorboard/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Data (simulator recordings)
+data/
+!data/README.md
+
+
+# Plots / generated figures (optional)
+docs/*.png
+docs/*.jpg
+docs/*.jpeg

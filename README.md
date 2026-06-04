@@ -1,4 +1,4 @@
-# Neural Pilot Cloning: End-to-End Autonomous Driving
+# Self Driving System
 
 An end-to-end deep learning system for autonomous steering in a driving simulator, inspired by **Nvidia’s PilotNet** architecture. The project implements a full pipeline from data acquisition and behavioral cloning to real-time inference in a closed-loop simulation.
 
